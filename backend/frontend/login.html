@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Janatha WellCare Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-bg">
+
+  <div class="login-card">
+    <h2 class="login-title">LOGIN TO PORTAL</h2>
+
+    <!-- Role -->
+    <select id="role" class="login-input">
+      <option value="user">User</option>
+      <option value="specialist">Specialist</option>
+    </select>
+
+    <!-- Username -->
+    <input id="username" class="login-input" placeholder="Username">
+
+    <!-- Password -->
+    <input id="password" type="password" class="login-input" placeholder="Password">
+
+    <!-- Login Button -->
+    <button class="login-btn" onclick="login()">Login</button>
+    <p style="text-align:center; margin-top:10px; font-size:13px;">
+  New user?
+  <a href="register.html">Register here</a>
+</p>
+
+
+    <!-- Message -->
+    <p id="msg" class="login-msg"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

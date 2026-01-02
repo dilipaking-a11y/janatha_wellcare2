@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Health Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="user-bg">
+
+  <div class="user-card">
+
+    <h2 class="user-title">User Health Dashboard</h2>
+
+    <!-- Full Name -->
+    <div class="input-group">
+      <span>👤</span>
+      <input id="name" placeholder="Full Name">
+    </div>
+
+    <!-- Age -->
+    <div class="input-group">
+      <span>🎂</span>
+      <input id="age" type="number" placeholder="Age">
+    </div>
+
+    <!-- Height -->
+    <div class="input-group">
+      <span>📏</span>
+      <input id="height" placeholder="Height (cm)">
+    </div>
+
+    <!-- Weight -->
+    <div class="input-group">
+      <span>⚖️</span>
+      <input id="weight" placeholder="Weight (kg)">
+    </div>
+
+    <!-- Health Issue -->
+    <div class="input-group">
+      <span>🩺</span>
+      <input id="issue" placeholder="Health Issue (fever, BP, pain)">
+    </div>
+
+    <!-- Goal -->
+    <div class="input-group">
+      <span>🎯</span>
+      <select id="goal">
+        <option>Weight Loss</option>
+        <option>Weight Gain</option>
+        <option>Diabetes Control</option>
+        <option>BP Control</option>
+        <option>General Fitness</option>
+      </select>
+    </div>
+
+    <!-- Buttons -->
+    <button class="btn-primary" onclick="saveHealth()">
+      💾 Save Health Details
+    </button>
+
+    <button class="btn-outline" onclick="goSpecialist()">
+      Next → Specialist Panel
+    </button>
+
+    <button class="btn-secondary" onclick="goCarePlan()">
+      View My Care Plan →
+    </button>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

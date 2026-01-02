@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Specialist Panel | Janatha WellCare</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="specialist-bg">
+
+  <div class="specialist-card">
+
+    <h2 class="title">🩺 Specialist Panel</h2>
+
+    <!-- Select User -->
+    <label class="label">Select User</label>
+    <select id="userList" class="input"></select>
+
+    <!-- Nutrition Advice -->
+    <div class="section">
+      <h3>🥗 Nutrition Advice</h3>
+      <textarea id="nutrition" placeholder="Enter nutrition advice here..."></textarea>
+    </div>
+
+    <!-- Health Suggestions -->
+    <div class="section">
+      <h3>❤️ Health Suggestions</h3>
+      <textarea id="suggestions" placeholder="Enter health suggestions here..."></textarea>
+    </div>
+    <!-- Gym Routine -->
+<div class="section">
+  <h3>🏋️ Gym Routine</h3>
+  <textarea id="gym" placeholder="Enter gym routine here..."></textarea>
+</div>
+
+<!-- Physical Training -->
+<div class="section">
+  <h3>🏃 Physical Training Advice</h3>
+  <textarea id="training" placeholder="Enter physical training advice here..."></textarea>
+</div>
+
+    <!-- Buttons -->
+    <button class="btn-generate" onclick="generateSuggestions()">
+      🤖 Generate Suggestions
+    </button>
+
+    <button class="btn-submit" onclick="submitCarePlan()">
+      Submit Care Plan
+    </button>
+    <button class="btn-outline" onclick="logoutSpecialist()">
+  Logout
+</button>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

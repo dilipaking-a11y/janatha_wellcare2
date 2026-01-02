@@ -1,0 +1,23 @@
+[
+  {
+    "username": "dilip",
+    "password": "123",
+    "age": "58",
+    "height": "178",
+    "weight": "69",
+    "issue": "high bp",
+    "goal": "BP Control"
+  },
+  {
+    "username": "danyy",
+    "password": "123"
+  },
+  {
+    "username": "chandana",
+    "password": "123"
+  },
+  {
+    "username": "dilip",
+    "password": "123"
+  }
+]
